@@ -1,0 +1,6 @@
+TransactionDate,Merchant_id,TransactionAmount,isFradulent,isForeignTransaction,isHighRiskCountry,DailyChargebackAvgAmt,6_MonthAvgChbkAmt,6_MonthChbkFreq,AverageAmountTransactionDay,Is_declined,TotalNumberOfDeclinesDay
+01-01-2025,12345,150,1,0,0,5,12,3,100,0,1
+02-01-2025,67890,220.5,0,1,1,3.5,10,2,120,1,2
+03-01-2025,11223,320.75,0,0,0,4,15,1,130,0,1
+04-01-2025,44556,125,1,1,1,6,13.5,4,110,1,3
+05-01-2025,78901,480.3,0,0,0,2.5,14,2,140,0,2
